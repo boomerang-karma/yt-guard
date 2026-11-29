@@ -1,0 +1,21 @@
+# ============================================================
+#  YouTube whitelist - only what is listed here is allowed.
+#  Everything else on YouTube (home feed, search, Shorts,
+#  random videos and channels) is blocked.
+#
+#  One URL per line. Text after the URL is an optional label.
+#  Lines starting with # are comments.
+#
+#  After editing: run apply.cmd again, then restart the browser.
+# ============================================================
+
+# --- Single videos (watch, youtu.be, shorts, live and embed links all work)
+# https://www.youtube.com/watch?v=dQw4w9WgXcQ   My lecture video
+# https://youtu.be/dQw4w9WgXcQ
+
+# --- Whole playlist (every video played inside that playlist is allowed)
+# https://www.youtube.com/playlist?list=PLxxxxxxxxxxxxxxxx   DSA course
+
+# --- Whole channel (channel page + its videos; its Shorts stay blocked)
+#     Use the @handle form (open the channel, copy the address bar).
+# https://www.youtube.com/@freecodecamp

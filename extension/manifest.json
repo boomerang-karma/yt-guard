@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "YT Guard",
+  "version": "1.0.0",
+  "description": "Allows only whitelisted YouTube videos, playlists and channels. Blocks feed, search and Shorts.",
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["parse.js", "content.js"],
+      "css": ["hide.css"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html", "whitelist.txt"],
+      "matches": ["*://*.youtube.com/*"]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+/* Page stays invisible until YT Guard has checked the URL. */
+html.ytg-pending body { visibility: hidden !important; }
+
+/* Distraction removal on the pages you are allowed to see. */
+#related,                                   /* "Up next" sidebar */
+ytd-watch-next-secondary-results-renderer,
+.ytp-endscreen-content,                     /* video grid at the end */
+.ytp-ce-element,                            /* end-screen cards */
+.ytp-autonav-endscreen-countdown-overlay,   /* autoplay countdown */
+.ytp-autonav-toggle-button-container,
+.ytp-pause-overlay,                         /* "More videos" when paused */
+ytd-reel-shelf-renderer,                    /* Shorts shelves */
+ytd-rich-shelf-renderer[is-shorts],
+ytd-guide-entry-renderer:has(a[title="Shorts"]),
+ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+yt-tab-shape[tab-title="Shorts"],           /* Shorts tab on channel pages */
+ytd-masthead #center,                       /* search box */
+ytd-merch-shelf-renderer {
+  display: none !important;
+}

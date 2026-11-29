@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blocked - YT Guard</title>
+  <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <main>
+    <h1>Not on your list</h1>
+    <p class="sub">This part of YouTube isn't in your whitelist, so YT Guard stopped it.</p>
+    <p class="from" id="from"></p>
+
+    <h2>What you allowed yourself</h2>
+    <ul id="list"></ul>
+    <p class="empty" id="empty" hidden>Your whitelist is empty. Add URLs to <code>whitelist.txt</code> and run <code>apply.cmd</code>.</p>
+  </main>
+  <script src="parse.js"></script>
+  <script src="blocked.js"></script>
+</body>
+</html>
